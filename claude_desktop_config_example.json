@@ -1,0 +1,14 @@
+{
+  "__comment__": "Claude Desktop 설정: ~/Library/Application Support/Claude/claude_desktop_config.json (macOS) 또는 %APPDATA%\\Claude\\claude_desktop_config.json (Windows)",
+
+  "mcpServers": {
+    "yt_history": {
+      "command": "python",
+      "args": ["/absolute/path/to/yt-history-search/mcp_server.py"],
+      "env": {
+        "YT_HISTORY_DB": "/absolute/path/to/yt-history-search/history.db",
+        "YT_HISTORY_INDEX": "/absolute/path/to/yt-history-search/index"
+      }
+    }
+  }
+}
